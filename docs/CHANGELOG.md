@@ -6,6 +6,9 @@
 - Bounded Vercel observation found no runtime-error clusters in the last 24 hours and no error/fatal log entries in the selected 50-minute window. Live HTTP/browser and real-device verification remain incomplete.
 - Sitemap lists 39 URLs; robots.txt allows crawling. IndexNow success confirms notification only, not Google indexing.
 - The two autonomous workflows continue to fail on push events with zero jobs because their current workflow triggers do not include push. No speculative workflow change was made.
+- Full source SEO sweep covered all 39 sitemap HTML routes: 28 tool pages, five guides and six core pages. All had title, description, canonical, index-follow robots and one H1; all tool pages also had WebApplication JSON-LD and Open Graph titles.
+- Tool explanatory copy is approximately 112-198 words and follows a repeated generic pattern; the five guides are approximately 310-382 words each but lack JSON-LD and Open Graph titles. Improve usefulness with page-specific examples/formulas rather than word-count padding.
+- Canonicals are root-relative, and common navigation links use `index.html` while the homepage canonical/sitemap use `/`. Track absolute-canonical and internal-link consistency as a follow-up, pending Google-selected-canonical inspection.
 - The separate audit of 16 reported unindexed URLs remains open pending exact Search Console URL Inspection evidence.
 
 
