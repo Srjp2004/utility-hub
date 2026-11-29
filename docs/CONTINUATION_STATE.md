@@ -1,14 +1,11 @@
-## 2026-11-29 - SEO guide discovery improvement in review
-- Starting baseline: `main` at `ce8f51d44ea51ac17283c7f0ea12523a2b561a06`; production Vercel READY on the same SHA; no open PRs before this change.
-- Created branch `seo/connect-guide-pages` from that exact main SHA.
-- Added contextual inbound links to the Discount, Image Compression, JSON Formatting and Loan Payment guides from their corresponding tool pages. Added a Practical Guides section to `tools.html` linking all four guides.
-- Updated sitemap `lastmod` only for the five pages whose visible content/navigation changed on 2026-11-29.
-- Changed files: `tools/discount-calculator.html`, `tools/image-compressor.html`, `tools/json-formatter.html`, `tools/loan-payment-calculator.html`, `tools.html`, `sitemap.xml`, and this documentation set.
-- Exact-head verification completed on 2026-11-29: UtilityHub Tests #542 passed on Node 20 and 22; Browser E2E #458 passed on Chromium, Firefox, WebKit, mobile Chromium and mobile WebKit; DevSecOps #389 passed browser security checks, source invariants, dependency audit and CodeQL; Quality Gate #247 passed.
-- Independent review confirmed four matching tool-to-guide links, all four guide links in the Tools directory, and 39 unique sitemap URLs with five genuine `lastmod` entries. No material issue found in the reviewed diff.
-- PR #195 is open, ready for review, mergeable and unmerged. Production remains on main SHA `ce8f51d44ea51ac17283c7f0ea12523a2b561a06`; no deployment performed.
-- Two autonomous workflow runs (#1012 and #603) failed at workflow level with zero jobs. Their definitions do not declare a `push` trigger, and no evidence justifies speculative workflow edits. This is recorded as an operational observation, not a failed PR verification gate.
-- Next: await explicit human approval before merging; after merge, verify post-merge Actions and Vercel production deployment.
+## 2026-11-29 - PR #195 merged and production deployment verified
+- PR #195 (`SEO: improve discovery paths for practical guides`) was squash-merged after explicit human approval at merge commit `ad61bd13e2ef1d2e8ce6a9365bdfe94d49ba1bea`; this is the current `main` SHA.
+- The exact PR head `2b7a04dc4de7571a56240a2a2b48d43353fcd6dd` passed UtilityHub Tests (Node 20/22), DevSecOps (CodeQL, dependency audit, source invariants and security browser checks), Browser E2E (Chromium, Firefox, WebKit, mobile Chromium and mobile WebKit), and Quality Gate.
+- Vercel production deployment `dpl_8bsn2xHGGzoDSkaWQXCF8tvpkX22` is READY for the exact merge SHA and is assigned to the production aliases, including `https://utility-hub-ten.vercel.app`.
+- Post-merge main runs: Tests run `46246493287` passed on Node 20/22; DevSecOps run `46246493160` and Browser E2E run `46246493126` were still running at this documentation checkpoint. Their remaining CodeQL/security-browser and five browser jobs were actively executing; do not claim these post-merge runs complete until rechecked.
+- No open PRs remain. The two autonomous workflow runs on the merge SHA failed before executing jobs (zero jobs); their push-trigger behavior remains a separate workflow configuration/operations issue. No speculative workflow changes were made.
+- Scope delivered: contextual inbound links from four utility pages, a Practical Guides section in the tools directory, five accurate sitemap `lastmod` values, and updated documentation. No calculator logic, dependencies, backend, security policy or deployment configuration changed.
+- Next: confirm post-merge DevSecOps and Browser E2E completion, then continue evidence-driven production observation and SEO monitoring. Google crawling/indexing is not guaranteed.
 
 
 ## 2026-10-06 - PR #194 exhaustive audit gate delivered
