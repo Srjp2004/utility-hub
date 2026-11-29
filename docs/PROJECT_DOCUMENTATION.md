@@ -1,3 +1,11 @@
+## 2026-11-29 - PR #195 merged and deployed
+- PR #195 was squash-merged with explicit approval at `ad61bd13e2ef1d2e8ce6a9365bdfe94d49ba1bea`, now the current `main` commit.
+- Exact PR-head Tests, DevSecOps, five-profile Browser E2E and Quality Gate all passed before merge. The exact-head commit was `2b7a04dc4de7571a56240a2a2b48d43353fcd6dd`.
+- Vercel production deployment `dpl_8bsn2xHGGzoDSkaWQXCF8tvpkX22` is READY and serves the exact merge SHA.
+- Post-merge Tests run `46246493287` passed on Node 20 and 22. DevSecOps run `46246493160` and Browser E2E run `46246493126` were still executing at this checkpoint; re-fetch before claiming completion.
+- The two autonomous workflow runs failed with zero jobs. This remains an independently scoped workflow-trigger issue, not evidence of a product security or application failure. No speculative workflow edits were made.
+- Delivered discovery improvement: contextual links from Discount Calculator, Image Compressor, JSON Formatter and Loan Payment Calculator to their guides, plus the Practical Guides directory section and five genuine sitemap modification dates. Google indexing is not guaranteed.
+
 ## 2026-11-29 - PR #195 verification evidence
 - Exact PR head `bdb771cee2755deee7f20a3bb4d91bfc4d2c9547` passed UtilityHub Tests #542 (Node 20 and 22), Browser E2E #458 (Chromium, Firefox, WebKit, mobile Chromium and mobile WebKit), DevSecOps #389 (browser security, source invariants, dependency audit and CodeQL), and Quality Gate #247.
 - Independent review confirmed all four tool-to-guide inbound links, the four directory links, 39 unique sitemap URLs and five genuine `lastmod` entries. No material issue was found in the reviewed change.
