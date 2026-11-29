@@ -1,3 +1,12 @@
+## 2026-11-29 - SEO guide discovery improvement in review
+- Starting baseline: `main` at `ce8f51d44ea51ac17283c7f0ea12523a2b561a06`; production Vercel READY on the same SHA; no open PRs before this change.
+- Created branch `seo/connect-guide-pages` from that exact main SHA.
+- Added contextual inbound links to the Discount, Image Compression, JSON Formatting and Loan Payment guides from their corresponding tool pages. Added a Practical Guides section to `tools.html` linking all four guides.
+- Updated sitemap `lastmod` only for the five pages whose visible content/navigation changed on 2026-11-29.
+- Changed files: `tools/discount-calculator.html`, `tools/image-compressor.html`, `tools/json-formatter.html`, `tools/loan-payment-calculator.html`, `tools.html`, `sitemap.xml`, and this documentation set.
+- No production deployment or merge performed. Tests, security checks, independent verification and PR review are pending.
+- Next: inspect the complete branch diff; verify all four guide links are inbound and crawlable; validate sitemap XML and `lastmod`; run repository-defined tests and await exact-head CI before presenting the PR for human review.
+
 
 ## 2026-10-06 - PR #194 exhaustive audit gate delivered
 - PR #194 was squash-merged into `main` at `5ed7bcf60e55bceec2a31b7f43d51df35bceca6e` after fresh exact-head Tests, Browser E2E, DevSecOps and Quality Gate evidence all passed on `3f6c24437a69658c1af89a789f61c74ded545924`.
