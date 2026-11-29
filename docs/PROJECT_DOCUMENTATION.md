@@ -1,3 +1,9 @@
+## 2026-11-29 - Guide discovery and internal-linking improvement
+- The four practical guides for discounts, image compression, JSON formatting and loan payments now have contextual inbound links from their matching tool pages.
+- The tools directory now includes a dedicated Practical Guides section linking to all four guides.
+- Sitemap `lastmod` values are set only for the five pages whose content/navigation changed in this update. Guide pages themselves were not modified.
+- The change is navigation-only and preserves the static, browser-local architecture and existing tool behavior.
+
 
 ## 2026-10-06 - Exhaustive 28-tool browser verification budget
 - The exhaustive primary-action smoke test is intentionally serial because it exercises all 28 published tool pages in one browser context and captures page/console errors across the complete surface.
