@@ -1,8 +1,10 @@
-## 2026-11-29 - SEO guide discovery links
-- Added contextual links from the Discount Calculator, Image Compressor, JSON Formatter and Loan Payment Calculator pages to their corresponding practical guides.
-- Added a visible Practical Guides section to the tools directory so all four guides have a clear internal discovery path.
-- Added genuine `lastmod` dates to the five sitemap entries whose visible content/navigation changed on 2026-11-29. Unchanged guide pages were not assigned new modification dates.
-- No calculator logic, dependencies, backend, security policy or deployment configuration changed. Exact-head Tests, Browser E2E, DevSecOps and Quality Gate passed; independent review found no material issue. PR #195 remains unmerged pending human approval. Production was not deployed.
+## 2026-11-29 - PR #195 merged and deployed
+- Squash-merged PR #195 at `ad61bd13e2ef1d2e8ce6a9365bdfe94d49ba1bea` after explicit approval.
+- Added contextual internal links from four utility pages to their matching practical guides and a Practical Guides section to the tools directory.
+- Updated sitemap `lastmod` for only the five pages whose visible content/navigation changed.
+- Exact PR-head Tests, DevSecOps, Browser E2E across five browser profiles and Quality Gate passed. Post-merge Tests run `46246493287` also passed on Node 20/22; post-merge DevSecOps and Browser E2E were still running at this checkpoint.
+- Vercel production deployment for the exact merge SHA is READY. No calculator logic, dependencies, backend, security policy or deployment configuration changed.
+- Autonomous workflow push runs failed before creating jobs; no speculative workflow changes were made.
 
 
 ## 2026-10-06 - PR #194 exhaustive 28-tool audit gate
