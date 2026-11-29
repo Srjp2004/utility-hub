@@ -1,10 +1,15 @@
-## 2026-11-29 - PR #195 merged and deployed
-- Squash-merged PR #195 at `ad61bd13e2ef1d2e8ce6a9365bdfe94d49ba1bea` after explicit approval.
-- Added contextual internal links from four utility pages to their matching practical guides and a Practical Guides section to the tools directory.
-- Updated sitemap `lastmod` for only the five pages whose visible content/navigation changed.
-- Exact PR-head Tests, DevSecOps, Browser E2E across five browser profiles and Quality Gate passed. Post-merge Tests run `46246493287` also passed on Node 20/22; post-merge DevSecOps and Browser E2E were still running at this checkpoint.
-- Vercel production deployment for the exact merge SHA is READY. No calculator logic, dependencies, backend, security policy or deployment configuration changed.
-- Autonomous workflow push runs failed before creating jobs; no speculative workflow changes were made.
+## 2026-11-29 - Final post-merge CI and production observation
+- Confirmed latest `main` SHA `80bf6c0717e42277c2f2eda671f9150766e2cc6d` after the PR #195 merge and documentation-only follow-up commits.
+- Final-main UtilityHub Tests run `46246612765`, DevSecOps run `46246612730`, Browser E2E run `46246612717`, and IndexNow Notification run `46246612713` all completed successfully.
+- Post-merge checks on PR #195 merge SHA `ad61bd13e2ef1d2e8ce6a9365bdfe94d49ba1bea` also completed successfully: Tests `46246493287`, DevSecOps `46246493160`, Browser E2E `46246493126`, IndexNow `46246493491`.
+- Vercel production deployment `dpl_6BfPp2uvzVLK4cDKbG5hrwx9dNa2` is READY for the exact latest main SHA at `https://utility-hub-ten.vercel.app`.
+- Bounded Vercel observation found no runtime-error clusters in the last 24 hours and no error/fatal log entries in the selected 50-minute window. Live HTTP/browser and real-device verification remain incomplete.
+- Sitemap lists 39 URLs; robots.txt allows crawling. IndexNow success confirms notification only, not Google indexing.
+- The two autonomous workflows continue to fail on push events with zero jobs because their current workflow triggers do not include push. No speculative workflow change was made.
+- Full source SEO sweep covered all 39 sitemap HTML routes: 28 tool pages, five guides and six core pages. All had title, description, canonical, index-follow robots and one H1; all tool pages also had WebApplication JSON-LD and Open Graph titles.
+- Tool explanatory copy is approximately 112-198 words and follows a repeated generic pattern; the five guides are approximately 310-382 words each but lack JSON-LD and Open Graph titles. Improve usefulness with page-specific examples/formulas rather than word-count padding.
+- Canonicals are root-relative, and common navigation links use `index.html` while the homepage canonical/sitemap use `/`. Track absolute-canonical and internal-link consistency as a follow-up, pending Google-selected-canonical inspection.
+- The separate audit of 16 reported unindexed URLs remains open pending exact Search Console URL Inspection evidence.
 
 
 ## 2026-10-06 - PR #194 exhaustive 28-tool audit gate
