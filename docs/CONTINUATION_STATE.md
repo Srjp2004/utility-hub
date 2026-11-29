@@ -1,3 +1,15 @@
+## 2026-11-29 - SEO guide discovery improvement in review
+- Starting baseline: `main` at `ce8f51d44ea51ac17283c7f0ea12523a2b561a06`; production Vercel READY on the same SHA; no open PRs before this change.
+- Created branch `seo/connect-guide-pages` from that exact main SHA.
+- Added contextual inbound links to the Discount, Image Compression, JSON Formatting and Loan Payment guides from their corresponding tool pages. Added a Practical Guides section to `tools.html` linking all four guides.
+- Updated sitemap `lastmod` only for the five pages whose visible content/navigation changed on 2026-11-29.
+- Changed files: `tools/discount-calculator.html`, `tools/image-compressor.html`, `tools/json-formatter.html`, `tools/loan-payment-calculator.html`, `tools.html`, `sitemap.xml`, and this documentation set.
+- Exact-head verification completed on 2026-11-29: UtilityHub Tests #542 passed on Node 20 and 22; Browser E2E #458 passed on Chromium, Firefox, WebKit, mobile Chromium and mobile WebKit; DevSecOps #389 passed browser security checks, source invariants, dependency audit and CodeQL; Quality Gate #247 passed.
+- Independent review confirmed four matching tool-to-guide links, all four guide links in the Tools directory, and 39 unique sitemap URLs with five genuine `lastmod` entries. No material issue found in the reviewed diff.
+- PR #195 is open, ready for review, mergeable and unmerged. Production remains on main SHA `ce8f51d44ea51ac17283c7f0ea12523a2b561a06`; no deployment performed.
+- Two autonomous workflow runs (#1012 and #603) failed at workflow level with zero jobs. Their definitions do not declare a `push` trigger, and no evidence justifies speculative workflow edits. This is recorded as an operational observation, not a failed PR verification gate.
+- Next: await explicit human approval before merging; after merge, verify post-merge Actions and Vercel production deployment.
+
 
 ## 2026-10-06 - PR #194 exhaustive audit gate delivered
 - PR #194 was squash-merged into `main` at `5ed7bcf60e55bceec2a31b7f43d51df35bceca6e` after fresh exact-head Tests, Browser E2E, DevSecOps and Quality Gate evidence all passed on `3f6c24437a69658c1af89a789f61c74ded545924`.

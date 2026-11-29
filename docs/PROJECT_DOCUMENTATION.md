@@ -1,3 +1,15 @@
+## 2026-11-29 - PR #195 verification evidence
+- Exact PR head `bdb771cee2755deee7f20a3bb4d91bfc4d2c9547` passed UtilityHub Tests #542 (Node 20 and 22), Browser E2E #458 (Chromium, Firefox, WebKit, mobile Chromium and mobile WebKit), DevSecOps #389 (browser security, source invariants, dependency audit and CodeQL), and Quality Gate #247.
+- Independent review confirmed all four tool-to-guide inbound links, the four directory links, 39 unique sitemap URLs and five genuine `lastmod` entries. No material issue was found in the reviewed change.
+- PR #195 remains unmerged pending human approval. Production remains on the pre-PR `main` SHA; no deployment has been triggered.
+- Autonomous workflow runs #1012 and #603 failed before creating jobs. The current workflow definitions do not include a `push` trigger. No speculative changes were made; investigate trigger configuration separately if autonomous workflow operation is required.
+
+## 2026-11-29 - Guide discovery and internal-linking improvement
+- The four practical guides for discounts, image compression, JSON formatting and loan payments now have contextual inbound links from their matching tool pages.
+- The tools directory now includes a dedicated Practical Guides section linking to all four guides.
+- Sitemap `lastmod` values are set only for the five pages whose content/navigation changed in this update. Guide pages themselves were not modified.
+- The change is navigation-only and preserves the static, browser-local architecture and existing tool behavior.
+
 
 ## 2026-10-06 - Exhaustive 28-tool browser verification budget
 - The exhaustive primary-action smoke test is intentionally serial because it exercises all 28 published tool pages in one browser context and captures page/console errors across the complete surface.
