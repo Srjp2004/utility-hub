@@ -5,11 +5,20 @@
   <url><loc>https://utility-hub-ten.vercel.app/privacy.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/terms.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/contact.html</loc></url>
-  <url><loc>https://utility-hub-ten.vercel.app/tools.html</loc></url>
+  <url>
+    <loc>https://utility-hub-ten.vercel.app/tools.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/percentage-calculator.html</loc></url>
-  <url><loc>https://utility-hub-ten.vercel.app/tools/discount-calculator.html</loc></url>
+  <url>
+    <loc>https://utility-hub-ten.vercel.app/tools/discount-calculator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/percentage-change-calculator.html</loc></url>
-  <url><loc>https://utility-hub-ten.vercel.app/tools/loan-payment-calculator.html</loc></url>
+  <url>
+    <loc>https://utility-hub-ten.vercel.app/tools/loan-payment-calculator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/interest-calculator.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/age-calculator.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/compound-interest-calculator.html</loc></url>
@@ -21,10 +30,16 @@
   <url><loc>https://utility-hub-ten.vercel.app/tools/date-difference-calculator.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/unit-converter.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/word-counter.html</loc></url>
-  <url><loc>https://utility-hub-ten.vercel.app/tools/image-compressor.html</loc></url>
+  <url>
+    <loc>https://utility-hub-ten.vercel.app/tools/image-compressor.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/image-resizer.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/image-converter.html</loc></url>
-  <url><loc>https://utility-hub-ten.vercel.app/tools/json-formatter.html</loc></url>
+  <url>
+    <loc>https://utility-hub-ten.vercel.app/tools/json-formatter.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/case-converter.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/password-generator.html</loc></url>
   <url><loc>https://utility-hub-ten.vercel.app/tools/time-duration-calculator.html</loc></url>
